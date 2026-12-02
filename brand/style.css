@@ -25,6 +25,7 @@
   --accent: #35e08a;
   --accent-dim: #1d7d4e;
   --warn: #f0a13a;
+  --cupid-accent: #ec4899;
   --max: 1180px;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
   --sans: "Inter Tight", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -259,6 +260,7 @@ section.band { border-block: 1px solid var(--line); background: rgba(14, 17, 20,
 }
 .badge-live { color: var(--accent); }
 .badge-next { color: var(--warn); }
+.badge-cupid { color: var(--cupid-accent); }
 
 .feature-list { margin: 0 0 1.4rem; padding: 0; list-style: none; }
 .feature-list li {
